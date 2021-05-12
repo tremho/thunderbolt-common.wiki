@@ -6,6 +6,12 @@ Relevant info:
 
 | className | Description |
 | --------  | ----------- |
+| ns-root   | root theme |
+| ns-modal | root theme modal |
+| ns-android, ns-ios | defined per platform |
+| ns-phone, ns-tablet | defined per device type |
+| ns-portrait, ns-landscape, ns-unknown | defined per orientation |
+| ns-light, ns-dark | dark mode support | 
 | h1 - h6   | Headings    |
 | body      | Paragraph text |
 | footnote  | caption text |
