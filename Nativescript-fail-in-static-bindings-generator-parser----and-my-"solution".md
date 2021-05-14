@@ -8,7 +8,7 @@ and so running their verbose command as suggested gives me something like this:
 ```
 Error processing '<path to my project>/platforms/android/app/src/main/assets/app/vendor.js:' SyntaxError: Unexpected token, expected ( (117451:695)
 ```
-of course, `vendor.js` is a gargantuan file, consisting of all the node_module code of the project, so I employed the tools of `sed` after a SO query for how to do so and with that was able to tease out the offending code and the lines around it in order to find which node module was responsible.  Sometimes the distribution code of the module is minified and that makes the detective work all the harder, but sometimes it's just a matter of finding the right number of lines before the offending problem to find a function name or something definitive that can be searched for.
+of course, `vendor.js` is a gargantuan file, consisting of all the node_module code of the project, so after a SO query for how to do so, I employed the tools of `sed` and `grep` and with that was able to tease out the offending code and the lines around it in order to find which node module was responsible.  Sometimes the distribution code of the module is minified and that makes the detective work all the harder, but sometimes it's just a matter of finding the right number of lines before the offending problem to find a function name or something definitive that can be searched for.
 
 For example, one such incidence:
 
