@@ -1,7 +1,6 @@
 
 |name| Size | Resolution | Similar To | API Level | Notes |
 |----|------|------------|------------|-----------|-------|
-
 | tiny | 2.7" | 240x320 |  | 28 | |
 | small| 3.7" | 480x800 | Nexus one | 25 | |
 | medium | 5.0" | 1080x1920 | Pixel 2 | 28 | |
