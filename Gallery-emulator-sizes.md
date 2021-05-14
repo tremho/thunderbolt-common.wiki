@@ -1,7 +1,7 @@
 
 |name| Size | Resolution | Similar To | API Level | Notes |
 |----|------|------------|------------|-----------|-------|
-| tiny | 2.7" | 240x320 |  -- <br/> iPhone 4s | 28, iOS 12.0 ||
+| tiny | 2.7" | 240x320 |  -- <br/> iPhone 4s | 28 <br/> iOS 12.0 ||
 | small| 3.7" | 480x800 | Nexus one | 25 | |
 | medium | 5.0" | 1080x1920 | Pixel 2 | 28 | |
 | large | 6.3" | 1440x3040 | Pixel 4 XL | 25 | |
