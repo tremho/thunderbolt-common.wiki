@@ -62,4 +62,12 @@ The only _right_ thing to do is to find this in its repository, fix it there and
 
 But today, I'm just trying to get some work done on my own project.
 
+###### UPDATE:
+I finally did find where this lives in repository, [here](https://github.com/NativeScript/android-runtime/blob/master/test-app/build-tools/jsparser/js_parser.js).
+Not sure what good that does me.
+I suppose I could bring this down and play with it and see if I can hack in a fix to post as PR
+
+But it actually looks like they are using the Babylon parser, so it may be an upstream issue there.
+
+
 
