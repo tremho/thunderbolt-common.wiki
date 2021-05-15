@@ -69,5 +69,10 @@ I suppose I could bring this down and play with it and see if I can hack in a fi
 
 But it actually looks like they are using the Babylon parser, so it may be an upstream issue there.
 
+#### Argh! Final update! It's FAKE NEWS!
+
+Shit.  It turns out the problem was the ns create, etc done by the cli script was still using `tns` instead of `ns` and that was enough to screw the pooch. After fixing that, it all works as expected again.
+
+
 
 
