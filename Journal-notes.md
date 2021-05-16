@@ -42,3 +42,18 @@ But then I found that things weren't coming across from the tens-template proper
 
 So late at night, I am finally ready to look at the responsive refactor for the menu bar.  Dusted off the resize event message stuff we had originally, but it won't suffice.  See the notes in the new cards.
 
+
+#### 5/15 Wine time
+
+I've traded whining for wining. Got the 'h' out of there.
+
+I got a response event for changing the class in Mobile. So that rocks. And it was relatively simple.
+But I'm still buggered by the inability to change the height of the title bar.  What the hell controls this?
+
+This is getting on my nerves.  Since I have the trigger working, the next step is to take the shot, but I can't because
+my shot is blinded by a truncated height.
+
+Too much wine, and more to the point too much whining from those who wish me to stop working.
+
+
+
