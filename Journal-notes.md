@@ -55,5 +55,41 @@ my shot is blinded by a truncated height.
 
 Too much wine, and more to the point too much whining from those who wish me to stop working.
 
+#### 5/18 On the other side
+__Hallelujah!__ I've finally gotten past the {N} SCSS hell and have a true responsive action now.
+
+Lots of nasty weirdness in {N} to fight with:
+   - inconsistencies between iOS and Android (toolbar) about grid cells with size or wrappers and not.
+   - Fine tune on how to define .constrained, .tiny, and .small
+   - Need to eliminate prior children (except the content)
+   - probably some stuff I'm forgetting in here too
+
+#### Next tasks
+
+###### ExportNS improvements
+What this will accomplish:
+- can make edits to tbTest code itself without a rebuild of Nativescript target
+- should be quasi-acceptable for hot updates
+- Will only do create if needed
+- Will do doctor after create
+  - look at doctor output for problems
+- Will error out on a problem
+- Will provide feedback and next steps
+
+###### Back Extensions
+This shouldn't be rocket science; it's just a can that's been kicked down the road too long now.
+
+###### TS Declarations
+Hasn't really been an annoyance yet, but I need to get these things cleaned up as I go instead of at the end
+where there will likely be problems.
+
+###### System menu directive
+Minor, but a worthwhile task.
+
+###### icons and assets
+are a good next step given our recent attention to menu
+
+###### init cli
+When we get to this point, we've earned a milestone marker.
 
 
