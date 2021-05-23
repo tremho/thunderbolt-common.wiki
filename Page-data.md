@@ -7,7 +7,7 @@ The problem with the scroll-view was that the children were looking to their imm
 
 I swear this was working with a edit directly to simple-label
 
-The solution was thus (in simple-label, and TODO: For all controls)
+The solution was thus (in StdComp For all controls)
 
 ```
             onBeforeUpdate(props, state) {
@@ -18,6 +18,3 @@ The solution was thus (in simple-label, and TODO: For all controls)
             },
 ```
 
-But, as the TODO: note above suggests, the next step was to make this more generic, and now it doesn't work anymore.
-
-__This is your mission__
