@@ -96,5 +96,5 @@ When we get to this point, we've earned a milestone marker.
 #### 5/25
 Okay.  Got some stuff done. Lots of little improvements. Feeling pretty good about it all.
 
-Currently looking at making consistent behaving basic layouts.  See Layouts and Properties page for this.
+Currently looking at making consistent behaving basic layouts.  See [Layouts and Properties](https://github.com/tremho/thunderbolt-common/wiki/Layouts-and-properties) page for this.
 
