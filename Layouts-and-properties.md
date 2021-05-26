@@ -11,3 +11,6 @@ We can do this in HTML by using flexbox layout instead of simple div and using t
 Some futzing around is necessary to determine if we are a client within a flex container or not, and if so, apply alignment.
 Also, stretch for a column in a horizontal stack w/vertical alignments requires setting line-height to the height of the container.
 
+##### For NativeScript
+We need to read the align properties and apply them as {N} alignment equivalents in the right places.
+
