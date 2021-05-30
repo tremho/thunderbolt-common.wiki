@@ -1,9 +1,11 @@
 
 ### StackLayout
 
-A StackLayout can have elements aligned within itself.
-
 A StackLayout may be declared as either 'horizontal' or 'vertical' orientation.  default orientation is vertical.
+
+A StackLayout can have elements aligned within itself. 
+
+StackLayout is modeled after the StackLayout of Nativescript. Think of it like a `<div>` or a `<span>` section in classic web design.
 
 #### Behaviors of StackLayout
 
