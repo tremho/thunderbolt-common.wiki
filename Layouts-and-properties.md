@@ -20,10 +20,33 @@ Since we are modeling after {N} behavior, all we need to do is read the align pr
 
 - A horizontal stack element will act as align=stretch by default in {N} and align=top in riot. (Possible TODO: apply a default verticalAlignment: top to {N} implementation)
 
+#### Properties of StackLayout
+
+- `orientation` -- _horizontal_ or _vertical_
 ----------------
 
-### Flexbox
+### FlexLayout
 
+The FlexLayout is based on the Flexbox CSS concept, and the Nativescript FlexboxLayout container.
+Please see documentation for [Flexbox](https://css-tricks.com/snippets/css/a-guide-to-flexbox/) and [FlexboxLayout](https://blog.nativescript.org/a-quick-introduction-to-flexbox-in-nativescript/)
+
+
+#### Properties of FlexLayout
+
+- `flexDirection` -- _row_ or _column_.  A horizontal flex layout uses _row_, a vertical layout uses _column_
+- `flexWrap` -- _nowrap_(default), _wrap_, _wrap-reverse_
+- `justifyContent` -- _flex-start_, _flex-end_, _center_, _space-around_, _space-between_
+Note that "space-evenly" is also supported for desktop only but will throw an error under Nativescript.
+- `alignItems` -- _flex-start_, _flex-end_, _center_, _baseline_, _stretch_
+- `alignContent` -- _flex-start_, _flex-end_, _center_, _space-around_, _space-between_, stretch
+
+#### Properties of FlexLayout children
+- `order` - ordinal number of position in group
+- `flexGrow' - relative amount this child is allowed to grow to fill space compared to siblings
+- `flexShrink` - relative amount this child is allowed to shrink to allow group to fit space compared to siblings
+- `alignSelf` - exception to the container's 'alignContent' setting (if any) for this child, forcing this child to align its own way.
+
+----------------
 
 
 
