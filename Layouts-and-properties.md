@@ -3,6 +3,8 @@
 
 A StackLayout can have elements aligned within itself.
 
+A StackLayout may be declared as either 'horizontal' or 'vertical' orientation.  default orientation is vertical.
+
 #### Behaviors of StackLayout
 
 - Horizontal stacks require an explicit height or they will not appear (in mobile). (Possible TODO: apply a default height:0 to riot implementation to mimic this limitation and avoid cross-platform confusion?)
