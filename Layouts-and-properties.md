@@ -3,9 +3,6 @@
 
 A StackLayout can have elements aligned within itself.
 
-##### For NativeScript
-Since we are modeling after {N} behavior, all we need to do is read the align properties and apply them as {N} alignment equivalents in the right places.
-
 #### Behaviors of StackLayout
 
 - Horizontal stacks require an explicit height or they will not appear (in mobile). (Possible TODO: apply a default height:0 to riot implementation to mimic this limitation and avoid cross-platform confusion?)
