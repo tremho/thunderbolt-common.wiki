@@ -27,6 +27,10 @@ StackLayout is modeled after the StackLayout of Nativescript. Think of it like a
 The FlexLayout is based on the Flexbox CSS concept, and the Nativescript FlexboxLayout container.
 Please see documentation for [Flexbox](https://css-tricks.com/snippets/css/a-guide-to-flexbox/) and [FlexboxLayout](https://blog.nativescript.org/a-quick-introduction-to-flexbox-in-nativescript/)
 
+#### Behaviors of FlexLayout
+
+In Mobile, certain items may assume a 'stretch' appearance by default where they do not for desktop.  
+Some features, such as the use of 'flexFlow' and 'space-evenly' will work for desktop, but fail under Nativescript.
 
 #### Properties of FlexLayout
 
@@ -36,6 +40,8 @@ Please see documentation for [Flexbox](https://css-tricks.com/snippets/css/a-gui
 Note that "space-evenly" is also supported for desktop only but will throw an error under Nativescript.
 - `alignItems` -- _flex-start_, _flex-end_, _center_, _baseline_, _stretch_
 - `alignContent` -- _flex-start_, _flex-end_, _center_, _space-around_, _space-between_, stretch
+
+Note that `flexFlow` shorthand is not supported, although it will work locally for desktop mode.
 
 #### Properties of FlexLayout children
 - `order` - ordinal number of position in group
