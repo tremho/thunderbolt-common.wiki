@@ -45,7 +45,7 @@ Note that `flexFlow` shorthand is not supported, although it will work locally f
 
 #### Properties of FlexLayout children
 - `order` - ordinal number of position in group
-- `flexGrow' - relative amount this child is allowed to grow to fill space compared to siblings
+- `flexGrow` - relative amount this child is allowed to grow to fill space compared to siblings
 - `flexShrink` - relative amount this child is allowed to shrink to allow group to fit space compared to siblings
 - `alignSelf` - exception to the container's 'alignContent' setting (if any) for this child, forcing this child to align its own way.
 
