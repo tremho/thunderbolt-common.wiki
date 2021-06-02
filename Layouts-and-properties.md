@@ -51,5 +51,11 @@ Note that `flexFlow` shorthand is not supported, although it will work locally f
 
 ----------------
 
+### GridLayout
+
+Implements a grid layout with most grid-like features, albeit with some modified syntax in some cases
+
+Note that the 'independent positioning context' test doesn't work on mobile because a) only left and top are available for {N} and they
+don't apply here because they only work on an AbsoluteLayout. It's possible to achieve this type of effect in {N} but it is done quite differently and needs to be done post-migration or with a custom component.
 
 
