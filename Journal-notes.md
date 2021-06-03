@@ -98,3 +98,10 @@ Okay.  Got some stuff done. Lots of little improvements. Feeling pretty good abo
 
 Currently looking at making consistent behaving basic layouts.  See [Layouts and Properties](https://github.com/tremho/thunderbolt-common/wiki/Layouts-and-properties) page for this.
 
+#### 6/3
+Got all the basic layout containers done.  Just need to finish off some related icing tasks.
+Have some cards in queue for improving the build chain a little and testing/tweaking some property support.
+
+Then I need to get to the perennially outstanding tasks of log support and i18n, icons and assets, and the init and doc cli support features.
+
+Going to need to start thinking forward to Alcaeus and WFD design and starts.
