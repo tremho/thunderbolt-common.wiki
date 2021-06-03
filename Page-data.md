@@ -3,10 +3,6 @@ Page data is set for the page and there is a page reset and then and update so a
 
 the children check for their page and if it was reset, they set text from their props, otherwise, from local bindings.
 
-The problem with the scroll-view was that the children were looking to their immediate parent as the page, which of course, it might not be.
-
-I swear this was working with a edit directly to simple-label
-
 The solution was thus (in StdComp For all controls)
 
 ```
