@@ -103,12 +103,12 @@ One may also use the css-standard `grid-column-start`, `grid-column-end`, `grid-
 
 Note that `grid-column-start`, `grid-column-end`, `grid-row-start`, `grid-row-end` are 1-based, whereas `col` and `row` are 0-based
 
-`col` - 0-based index of the target column in a grid, or if used in conjunction with `gridArea`, the offset from the start of the named area.
-`row` - 0-based index of the target column in a grid, or if used in conjunction with `gridArea`, the offset from the start of the named area.
-`colSpan` - number of columns in the grid this target definition should span.  Values < 1 are invalid.
-`rowSpan` - number of rows in the grid this target definition should span.  Values < 1 are invalid.
-`gridArea` - name of grid area as defined by `gridTemplateAreas`.  Used alone, this will target the entirety of columns and rows in the definition. Used in conjunction with `col` and `row` offsets, the target will be the first named column/row offset by these amounts, and the
-`colSpan`/`rowSpan` properties can then define any additional adjacent inclusion.  
+- `col` - 0-based index of the target column in a grid, or if used in conjunction with `gridArea`, the offset from the start of the named area.
+- `row` - 0-based index of the target column in a grid, or if used in conjunction with `gridArea`, the offset from the start of the named area.
+- `colSpan` - number of columns in the grid this target definition should span.  Values < 1 are invalid.
+- `rowSpan` - number of rows in the grid this target definition should span.  Values < 1 are invalid.
+- `gridArea` - name of grid area as defined by `gridTemplateAreas`.  Used alone, this will target the entirety of columns and rows in the definition. Used in conjunction with `col` and `row` offsets, the target will be the first named column/row offset by these amounts, and the
+- `colSpan`/`rowSpan` properties can then define any additional adjacent inclusion.  
 
 
 
