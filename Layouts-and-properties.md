@@ -64,7 +64,7 @@ don't apply here because they only work on an AbsoluteLayout. It's possible to a
 
 ###### Defining the grid
 `columns` | `gridTemplateColumns` 
-- Defines a series of columns widths separated by space.  Widths may be in units (e.g. 100px), or the keyword `auto` (column finds its own size based on content), or a 'free-space' expression.  A `free-space expression` is a number followed by either the letters `fr` or the `*` character (* and fr are synonymous and interchangeable). An instance of `fr` or `*` without a preceding number is equivalent to `1*`.  Free-space expressions can be understood as taking the free space left after sizing other columns then dividing this by the number of free-space expressions to get an even distribution, then multiplying this even distribution amount by the number associated with each expression to get the resulting width for each space.
+- Defines a series of columns widths separated by space.  Widths may be in units (e.g. 100px), or the keyword `auto` (column finds its own size based on content), or a 'free-space' expression.  A `free-space expression` is a number followed by either the letters `fr` or the `*` character (* and fr are synonymous and interchangeable). An instance of `fr` or `*` without a preceding number is equivalent to `1*`.  Free-space expressions can be understood as taking the free space left after sizing other columns then dividing this by the number of free-space expressions to get an even distribution, then multiplying this even distribution amount by the number associated with each expression to get the resulting width for each space.<br/>
 Example use of `columns`:  `columns: "auto 200px * 2* *"`. Defines 4 columns of various sizes.
  
 
