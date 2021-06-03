@@ -108,7 +108,9 @@ The direct children of GridLayout can specify their location within the grid usi
 
 One may also use the css-standard `grid-column-start`, `grid-column-end`, `grid-row-start`, `grid-row-end` properties for this purpose.
 
-Note that `grid-column-start`, `grid-column-end`, `grid-row-start`, `grid-row-end` are 1-based, whereas `col` and `row` are 0-based
+Note that `grid-column-start`, `grid-column-end`, `grid-row-start`, `grid-row-end` are 1-based, whereas `col` and `row` are 0-based.
+
+Negative values (to index from end) are not supported as they are in true CSS
 
 - `col` - 0-based index of the target column in a grid, or if used in conjunction with `gridArea`, the offset from the start of the named area.
 - `row` - 0-based index of the target column in a grid, or if used in conjunction with `gridArea`, the offset from the start of the named area.
