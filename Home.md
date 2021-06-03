@@ -18,7 +18,7 @@ Introductory and overview articles you might want to start with include these:
 
 [MVC Architecture and Data Bindings](https://github.com/tremho/thunderbolt-common/wiki/Data-bindings-and-Page-data)
 
-[Standard Layouts]()
+[Standard Layouts](https://github.com/tremho/thunderbolt-common/wiki/Layouts-and-properties)
 
 [Standard Components]()
 
