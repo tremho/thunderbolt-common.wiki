@@ -1,6 +1,8 @@
 
 Thunderbolt features a comprehensive [Model/View/Controller](https://blog.codinghorror.com/understanding-model-view-controller/) style architecture.  UI elements are updated _'automagically'_ in response to changes of the model.  In ideal principle, all data belongs in the model, and the view of that data is represented by the UI as the data changes.  All the app (the _controller_) needs to do once the bindings have been set up is manipulate the data in response to changes as the app goes about its business (aka 'business logic'). 
 
+More precisely, Thunderbolt implements something closer to an "MVP (Model/View/Presenter)" paradigm because the UI itself is separated by different host UI technologies (Electron/HTML vs. Nativescript), the "View" implementation is dependent upon the semantic framing of the "Presenter" portions of the "Controller" (as seen most notably within the AppCore, ComCommon, and similar classes).
+
 #### Model data 
 Data in the app may be contained within the app "Model".  The app model object may be accessed with `appCore.model`.  
 It has the functions `setAtPath(path, value)` and `getAtPath(path)` where _path_ is a notation describing an entry in the model.  For example,
