@@ -7,4 +7,4 @@
 | large | 6.3" | 1440x3040 | Pixel 4 XL | 25 | |
 | tablet1 | 7.02" | 1200x1920 | Nexus 7 | 28 | handheld, portrait |
 | tablet2 | 9.94" | 2560x1800 | Pixel C | 28 | standard, landscape |
-| tablet3 | 13.5" | 2560x1440  | Freeform | 30 | Wide format, landscape |
+| tablet3 | 13.5" | 2560x1440  | Freeform | 30 | Wide format, landscape <br/> _Not working_ |
