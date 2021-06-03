@@ -1,4 +1,6 @@
 
+Thunderbolt features a comprehensive [Model/View/Controller](https://blog.codinghorror.com/understanding-model-view-controller/) style architecture.  UI elements are updated _'automagically'_ in response to changes of the model.  In ideal principle, all data belongs in the model, and the view of that data is represented by the UI as the data changes.  All the app (the _controller_) needs to do once the bindings have been set up is manipulate the data in response to changes as the app goes about its business (aka 'business logic'). 
+
 #### Model data 
 Data in the app may be contained within the app "Model".  The app model object may be accessed with `appCore.model`.  
 It has the functions `setAtPath(path, value)` and `getAtPath(path)` where _path_ is a notation describing an entry in the model.  For example,
@@ -36,4 +38,10 @@ Updates are handled in StdComp For all controls:
               // console.log(this.root.tagName, 'onBeforeUpdate', props, state, this.bound)
             },
 ```
+
+### Page Data vs. Bindings
+
+Bindings are an efficient means of binding directly to a component. It is more efficient than page data, but it is also much more granular.  If you have a lot of information to display, doling it out one model slot per item is very tedious and difficult to manage.  Page Data on the other hand allows you to update a data object associated with the page directly.  Unlike a binding, which updates only the component affected and only when that particular bound value changes, each page data update will refresh all the components on the page, with every data change.  This is not necessarily as time-consuming as it might sound, since the update mechanisms of the UI layers handle this efficiently in their own ways.  
+However, it's good to be aware of the differences and the tradeoffs when designing the model / view orchestration for a page.
+
 
