@@ -94,6 +94,7 @@ would be represented as `areaRow1="a b c" areaRow2="d e f"`.
 #### Other properties of GridLayout
 - `gap` | `gridGap` - Defines the margin to be placed around grid cells.
 
+Note: CSS-standards `grid-auto-columns`, `grid-auto-rows`, and `grid-auto-flow` are not supported
 
 #### Properties of GridLayout children
 
