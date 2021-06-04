@@ -91,13 +91,10 @@ will result in the output:
     <simple-text text="example of embedding" color="green"/>
 
 #### Table of recognized preprocessor directives
-| h | h2 |
-| - | -- |
-| a | 1  |
-| b | 2  |
 
-|-directive                 -|- description                                                                                              -|
-| =========                 | ===========                                                                                              |
+-------
+| directive                 | description                                                                                              |
+| ---------                 | -----------                                                                                             |
 | #if desktop               | evaluates `true` when output is targeted to desktop project, `false` when exporting to Nativescript.     |
 | #if mobile                | evaluates `true` when output is targeted to Nativescript export, `false` for desktop.                    |
 | #if true                  | always evaluates `true` |
@@ -109,3 +106,4 @@ will result in the output:
 | #end if <br/> #endif      | ends an `#if`/`#else`/`#else if` block. |
 | #define _token_ = _value_ | Assigns the value _value_ to be represented by the token name _token_. |
 | #{_token_}                | Finds a previously defined token named _token_ and the value for that token is substituted in its place |
+-------
