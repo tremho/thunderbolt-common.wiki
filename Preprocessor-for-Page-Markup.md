@@ -20,7 +20,7 @@ It is important that each preprocessor line be contained within its own comment 
 #### Case-sensitivity
 Preprocessor directives themselves are not case sensitive.  That is, `#define`, `#DEFINE`, and `#Define` are all equivalent, as are `#if` and `#IF`.
 
-_Tokens_ and their _referenced values_, however, ARE case-sensitive.  Thus, `#define COLOR=GREEN`  is not the same as `#define color=green`
+_Tokens_ and their _referenced values_, however, __are__ case-sensitive.  Thus, `#define COLOR=GREEN`  is not the same as `#define color=green`
 
 #### Reserved tokens
 The following tokens are reserved and should not be used when defining custom values.  
