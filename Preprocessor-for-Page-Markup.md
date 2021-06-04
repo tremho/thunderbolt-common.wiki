@@ -91,6 +91,10 @@ will result in the output:
     <simple-text text="example of embedding" color="green"/>
 
 #### Table of recognized preprocessor directives
+| h | h2 |
+| - | -- |
+| a | 1  |
+| b | 2  |
 
 |-directive                 -|- description                                                                                              -|
 | =========                 | ===========                                                                                              |
