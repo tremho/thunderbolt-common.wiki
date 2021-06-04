@@ -18,12 +18,12 @@ Preprocessor statements are enclosed within an XML-style comment, like this:
 It is important that each preprocessor line be contained within its own comment wrapper (`<!-- -->`). Multi-line comments containing preprocessor directives is unsupported.
 
 #### Case-sensitivity
-Preprocessor directives themselves are not case sensitive.  That is #define, #DEFINE, and #Define are all equivalent, as is #if and #IF.
+Preprocessor directives themselves are not case sensitive.  That is, `#define`, `#DEFINE`, and `#Define` are all equivalent, as are `#if` and `#IF`.
 
-Tokens and values referenced, however, ARE case-sensitive.  Thus, `#define COLOR=GREEN`  is not the same as `#define color=green`
+_Tokens_ and their _referenced values_, however, ARE case-sensitive.  Thus, `#define COLOR=GREEN`  is not the same as `#define color=green`
 
 #### Reserved tokens
-the following tokens are reserved and should not be used when defining custom values.  
+The following tokens are reserved and should not be used when defining custom values.  
 Each of these tokens are semi-case insensitive, meaning, for example, `DESKTOP`, `desktop`, and `Desktop` are all reserved, but something like `dEskToP` is not.
 
 - `DESKTOP` - used as in `<!-- #if desktop -->`  Evaluates true if output is destined for Desktop applications
