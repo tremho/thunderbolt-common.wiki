@@ -79,7 +79,7 @@ There may be spaces around the `==` or `!=` operators to separate the token and 
 
 #### Emitting defined values in markup
 
-You can create a "macro" that is emitted into the emitted markup by defining a token with a value and referencing that token with #{name} in your code.
+You can create a value of _substitution text_ (aka "macro") that is emitted into the emitted markup by defining a token with a value and referencing that token with #{name} in your code.
 
 For example:
 
