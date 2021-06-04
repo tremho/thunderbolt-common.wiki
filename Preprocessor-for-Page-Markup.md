@@ -92,7 +92,7 @@ will result in the output:
 
 #### Table of recognized preprocessor directives
 
-| directive                 | description                                                                                              |
+|-directive                 -|- description                                                                                              -|
 | =========                 | ===========                                                                                              |
 | #if desktop               | evaluates `true` when output is targeted to desktop project, `false` when exporting to Nativescript.     |
 | #if mobile                | evaluates `true` when output is targeted to Nativescript export, `false` for desktop.                    |
