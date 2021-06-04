@@ -11,11 +11,11 @@ This is where the preprocessor comes in. Use it to conditionally emit sections o
 
 Preprocessor statements are enclosed within an XML-style comment, like this:
 
-    <!-- #if desktop
+    <!-- #if desktop -->
     <!-- #define Mode=Release -->
     <!-- #else -->
     <!-- #define Mode=Development -->
-    <!-- #end if
+    <!-- #end if -->
 
 It is important that each preprocessor line be contained within its own comment wrapper (`<!-- -->`). Multi-line comments containing preprocessor directives is unsupported.
 
