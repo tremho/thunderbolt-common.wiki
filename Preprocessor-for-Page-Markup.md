@@ -90,6 +90,16 @@ will result in the output:
 
     <simple-text text="example of embedding" color="green"/>
 
+##### Null handling
+
+An undefined token will return an empty string (""), but of course without the quotes.
+To test for an undefined value, simply do not include a value to test. Example:  `<!-- #if Unknown== -->` returns true if `Unknown` is not defined.
+
+##### Redefinition
+
+Token values can be redefined. A previously defined value will change if a new #define statement declares it with a new value.
+A token can be reset by `<!-- #define Token= -->`, which effectively sets the value of _Token_ to nothing.
+
 #### Table of recognized preprocessor directives
 
 -------
