@@ -37,14 +37,14 @@ Each of these tokens are semi-case insensitive, meaning, for example, `DESKTOP`,
 
 A common use of the preprocessor is to target markup code to either desktop or mobile separately.
 
-<!-- #if desktop -->
-<simple-label text="This appears only for desktop"/>
-<!-- #else -->
-<simple-label text="This appears only for mobile"/>
-
-<!--- #if false -->
-<... all the markup here will be ignored...>
-<!-- #end if -->
+    <!-- #if desktop -->
+    <simple-label text="This appears only for desktop"/>
+    <!-- #else -->
+    <simple-label text="This appears only for mobile"/>
+    
+    <!--- #if false -->
+    <... all the markup here will be ignored...>
+    <!-- #end if -->
 
 
 #### Define a value
