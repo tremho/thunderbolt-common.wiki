@@ -88,19 +88,23 @@ However, `repeat(<count>, <expr>)` is allowed, as in `rows="repeat(4, *)"` (but 
 
 ###### Defining with named areas
 The CSS grid specification defines [grid-template-areas](https://developer.mozilla.org/en-US/docs/Web/CSS/grid-template-areas) 
-as a block of grid area names arranged in a multi-line string.  Thunderbolt supports this indirectly, by allowing the definition of 
-a grid column names per row using `areaRow<n>` where _n_ is an integer starting with 1 and incrementing for each successive row definition.
+as a block of grid area names arranged in a multi-line string.  Thunderbolt supports this, but the css syntax for defining the grid is altered to allow a definition via XML.  Lines are separated by a / character.
 That is, the block:
 ```
 a b c
 d e f
 ```
-would be represented as `areaRow1="a b c" areaRow2="d e f"`.
+would be represented as `areas="a b c/d e f"`.
+
+- `areas` | `gridTemplateAreas` - both of these work the same to supply the definition block using the '/' character to denote line breaks, as noted above
 
 #### Other properties of GridLayout
 - `gap` | `gridGap` - Defines the margin to be placed around grid cells.
 
-Note: CSS-standards `grid-auto-columns`, `grid-auto-rows`, and `grid-auto-flow` are not supported
+
+Note: The rows declared by `areas` are the same as if they had been declared as `auto`. The CSS `grid-template` property, an all-in-one block declaration that combines elements of GridTemplateAreas with specifics for row properties, is not supported by Thunderbolt.  If you need specifics, you must use 'columns' and 'rows' declarations and forego the use of named areas.
+
+Note: CSS-standard features `grid-auto-columns`, `grid-auto-rows`, and `grid-auto-flow` are not supported. Behavior of the implicit grid areas outside of the explicit grid remains unexplored.
 
 #### Properties of GridLayout children
 
@@ -110,7 +114,7 @@ One may also use the css-standard `grid-column-start`, `grid-column-end`, `grid-
 
 Note that `grid-column-start`, `grid-column-end`, `grid-row-start`, `grid-row-end` are 1-based, whereas `col` and `row` are 0-based.
 
-Negative values (to index from end) are not supported as they are in true CSS
+Negative values (to index from end) are not supported as they are in true CSS.
 
 - `col` - 0-based index of the target column in a grid, or if used in conjunction with `gridArea`, the offset from the start of the named area.
 - `row` - 0-based index of the target column in a grid, or if used in conjunction with `gridArea`, the offset from the start of the named area.
