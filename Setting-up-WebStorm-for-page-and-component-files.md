@@ -20,6 +20,6 @@ But HTML is a very forgiving subset of XML, and as it happens, an HTML format sy
 - *.tbp
 - *.tbpg
 
-Now when you edit these files, the XML portion will be syntax aware and notify you of errors, etc.
+Now when you edit these files, the XML portion will be syntax aware and notify you of errors, etc.  Note you may receive a number of warnings about non-standard HTML (unrecognized tags, etc) that you can safely ignore.  Structural errors, though like unclosed tags or bad attribute syntax appear as red errors and are valid issues.
 
 Other IDE editors generally have similar setup features.  
