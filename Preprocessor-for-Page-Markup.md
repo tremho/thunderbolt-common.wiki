@@ -15,7 +15,7 @@ Preprocessor statements are enclosed within an XML-style comment, like this:
     <!-- #define Mode=Development -->
     <!-- #end if
 
-It is important that each preprocessor line be contained within its own comment wrapper (<!-- -->). Multi-line comments containing preprocessor directives is unsupported.
+It is important that each preprocessor line be contained within its own comment wrapper (`<!-- -->`). Multi-line comments containing preprocessor directives is unsupported.
 
 #### Case-sensitivity
 Preprocessor directives themselves are not case sensitive.  That is #define, #DEFINE, and #Define are all equivalent, as is #if and #IF.
