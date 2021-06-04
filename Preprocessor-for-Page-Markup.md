@@ -3,6 +3,8 @@
 
 When composing page markup, there are occasionally instances where you might want to have different markup for different situations that you can define.
 
+_Note: Preprocessor operations for Component markup is not currently supported_
+
 This is where the preprocessor comes in. Use it to conditionally emit sections of markup depending upon conditionals.  Define values that may be used to test as conditionals, or to embed within the emitted line code.
 
 #### Declaring a preprocessor statement
@@ -28,8 +30,8 @@ Each of these tokens are semi-case insensitive, meaning, for example, `DESKTOP`,
 
 - `DESKTOP` - used as in `<!-- #if desktop -->`  Evaluates true if output is destined for Desktop applications
 - `MOBILE` - used as in `<!-- #if mobile -->`  Evaluates true if output is destined for Nativescript mobile export
-- `TRUE` - may be useful for troubleshooting. Always evaluates true.
-- `FALSE` - may be useful for troubleshooting. Always evaluates false.
+- `TRUE` - used as in `<!-- #if true -->` May be useful for troubleshooting. Always evaluates true.
+- `FALSE` - used as in `<!-- #if false -->` May be useful for troubleshooting. Always evaluates false.
 
 #### Conditional code by target
 
