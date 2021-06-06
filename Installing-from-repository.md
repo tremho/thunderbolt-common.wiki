@@ -88,9 +88,9 @@ _do it manually_:
 
 8) create the directories `src`, `src/assets`, `src/components`, `src/pages` `src/scss`
 
-9) At this point you are ready to create a Thunderbolt app.  Follow the directions elsewhere for this
+9) At this point you are ready to create a Thunderbolt app.  Follow the directions elsewhere for this (synopsis: create `tbAppBack.ts` and `tbAppFront.ts` in `src`, and your page code in `src/pages`.  Then execute `tbx build` / `tbx run`.)
 
-10) If you make changes in the repositories, you must rebuild these for your tbx app to see the changes.  Here's a handy make script that updates all the thunderbolt modules:
+10) If you make code changes in the repositories, you must rebuild these for your tbx app to see the changes.  Here's a handy make script that updates all the thunderbolt modules: 
 ```
 CWD=`pwd`
 cd ../thunderbolt-common; tsc;  npm link
