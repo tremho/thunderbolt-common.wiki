@@ -4,7 +4,7 @@ _TODO: Write overview content here_
 
 Introductory and overview articles you might want to start with include these:
 
-[Installation]()
+[Installation](https://github.com/tremho/thunderbolt-common/wiki/Installing-from-repository)
 
 [Creating a Thunderbolt Project]()
 
