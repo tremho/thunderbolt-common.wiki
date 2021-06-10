@@ -7,7 +7,30 @@ Subfolders within assets is fine.  Thus, if you have an image at `src/assets/ima
 Note that on Android, you will see 4-5 error messages such as `java.net.MalformedURLException: no protocol: images/myImage.png` emitted
 at the Nativescript console, however, the image will appear, so you can ignore these false warnings (they occur because Android tries to qualify the image path before the url has been rebased).  Fortunately, though, if there actually _is_ an error loading the file (as in it does not exist), you will see an error such as `java.io.FileNotFoundException: /data/data/org.nativescript.tbTest/files/app/assets/images/myImage.png (No such file or directory)`
 
-Background images from remote URL
+Background images from remote URL work as expected without spurious noise.
+
+Note that on Android, image sizes will appear much smaller (about 3.5X smaller) than on iOS or Electron.
+
+Setting background properties from CSS requires use the individual properties (i.e. `background` won't work across targets and `background-settings` isn't supported from CSS) 
+
+When setting an image url from CSS, if the image comes from the assets folder, specify it like this for Nativescript
+
+  background-image: url("images/myImage.png");
+
+and like this for Electron:
+
+  background-image: url("./assets/images/myImage.png");
+
+While it is indeed unfortunate to have to split your CSS in this way, that's the way it is. You can use prefixed SCSS file names (styles.mobile.scss, styles.desktop.scss) to record the differences, or use the runtime classes:
+
+  .myStyle {
+      background-image: url("./assets/images/myImage.png")
+  }
+  .ns-android, .ns-ios .myStyle {
+      background-image: url("image/myImage.png")
+  }
+
+
 
 
 
