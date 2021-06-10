@@ -9,7 +9,7 @@ at the Nativescript console, however, the image will appear, so you can ignore t
 
 Background images from remote URL work as expected without spurious noise.
 
-Note that on Android, image sizes will appear much smaller (about 3.5X smaller) than on iOS or Electron.
+Note that on Android, full image sizes will appear much smaller (about 3.5X smaller) than on iOS or Electron.  _Curiously, sized images appear at a size consistent with the other platform appearances, though_.
 
 Setting background properties from CSS requires using the individual properties (i.e. `background` won't work across targets and `background-settings` isn't supported from CSS) 
 
