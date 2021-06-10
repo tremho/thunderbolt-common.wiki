@@ -13,7 +13,7 @@ Note that on Android, image sizes will appear much smaller (about 3.5X smaller) 
 
 Setting background properties from CSS requires using the individual properties (i.e. `background` won't work across targets and `background-settings` isn't supported from CSS) 
 
-When setting an image url from CSS, if the image comes from the assets folder, specify it like this for Nativescript
+When setting a local image url from CSS, the image comes from the assets folder. Specify it like this for Nativescript:
 
       background-image: url("images/myImage.png");
 
