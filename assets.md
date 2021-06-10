@@ -21,7 +21,7 @@ and like this for Electron:
 
       background-image: url("./assets/images/myImage.png");
 
-While it is indeed unfortunate to have to split your CSS in this way, that's the way it is. You can use prefixed SCSS file names (myStyles.mobile.scss, myStyles.desktop.scss) to record the differences, or use the runtime classes:
+While it is indeed unfortunate to have to split your CSS in this way, that's the way it is. You can use prefixed SCSS file names (myStyles.mobile.scss, myStyles.desktop.scss) to declare separate scss rules, or use the runtime classes to override:
 
       .myStyle {
           background-image: url("./assets/images/myImage.png")
