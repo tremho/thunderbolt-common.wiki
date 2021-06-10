@@ -1,6 +1,6 @@
 All assets are based off of the `src/assets` folder of project.  This is migrated to the effective webroot for both the Electron and Nativescript builds.
 
-When supplying an image url for `background-settings` or `background-image`, use the form "url('path')"
+When supplying an image url for `background-settings` or `background-image`, use the form "url('path')" (see discussion on [background-settings](https://github.com/tremho/thunderbolt-common/wiki/Alternative-XML-properties#background-vs-backgroundsettings))
 
 Subfolders within assets is fine.  Thus, if you have an image at `src/assets/images/myImage.png`, you could specify background-image="url('images/myImage.png')" to reference this image as a background.
 
