@@ -23,5 +23,5 @@ You can also use the individual background properties in either XML markup or in
 - __background-image__ _see [notes]()_
 - __background-repeat__
 - __background-position__ _note that if providing values, both must be provided._
-- __background-size__ _note that if providing values, both must be provided._ also: _unsized Android images will be smaller than elsewhere_
+- __background-size__ _note that if providing values, both must be provided._ also: _unsized Android images will be smaller than elsewhere, but sized images are consistent with the appearance of other platforms_
 
