@@ -32,7 +32,7 @@ While it is indeed unfortunate to have to split your CSS in this way, that's the
           }
       }
 
-
+or alternately, declare other aspects of the class in CSS, but put the background-image in the markup, where it is handled by the XML properties normalization.
 
 
 
