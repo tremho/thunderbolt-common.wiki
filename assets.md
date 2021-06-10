@@ -15,11 +15,11 @@ Setting background properties from CSS requires use the individual properties (i
 
 When setting an image url from CSS, if the image comes from the assets folder, specify it like this for Nativescript
 
-  background-image: url("images/myImage.png");
+      background-image: url("images/myImage.png");
 
 and like this for Electron:
 
-  background-image: url("./assets/images/myImage.png");
+      background-image: url("./assets/images/myImage.png");
 
 While it is indeed unfortunate to have to split your CSS in this way, that's the way it is. You can use prefixed SCSS file names (styles.mobile.scss, styles.desktop.scss) to record the differences, or use the runtime classes:
 
