@@ -11,7 +11,7 @@ Background images from remote URL work as expected without spurious noise.
 
 Note that on Android, image sizes will appear much smaller (about 3.5X smaller) than on iOS or Electron.
 
-Setting background properties from CSS requires use the individual properties (i.e. `background` won't work across targets and `background-settings` isn't supported from CSS) 
+Setting background properties from CSS requires using the individual properties (i.e. `background` won't work across targets and `background-settings` isn't supported from CSS) 
 
 When setting an image url from CSS, if the image comes from the assets folder, specify it like this for Nativescript
 
