@@ -1,0 +1,13 @@
+All assets are based off of the `src/assets` folder of project.  This is migrated to the effective webroot for both the Electron and Nativescript builds.
+
+When supplying an image url for `background-settings` or `background-image`, use the form "url('path')"
+
+Subfolders within assets is fine.  Thus, if you have an image at `src/assets/images/myImage.png`, you could specify background-image="url('images/myImage.png')" to reference this image as a background.
+
+Note that on Android, you will see 4-5 error messages such as `java.net.MalformedURLException: no protocol: images/myImage.png` emitted
+at the Nativescript console, however, the image will appear, so you can ignore these false warnings (they occur because Android tries to qualify the image path before the url has been rebased).  Fortunately, though, if there actually _is_ an error loading the file (as in it does not exist), you will see an error such as `java.io.FileNotFoundException: /data/data/org.nativescript.tbTest/files/app/assets/images/myImage.png (No such file or directory)`
+
+Background images from remote URL
+
+
+
