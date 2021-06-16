@@ -105,3 +105,19 @@ Have some cards in queue for improving the build chain a little and testing/twea
 Then I need to get to the perennially outstanding tasks of log support and i18n, icons and assets, and the init and doc cli support features.
 
 Going to need to start thinking forward to Alcaeus and WFD design and starts.
+
+
+#### 6/15
+This journal has been neglected of late, and that's okay (it's a good thing).
+But I wanted to relate my frustration with fonts here.
+I started with the assumption I could treat a change in font-family the same as all the other properties I've been giving API access to.
+But as it turns out, (surprise?) Nativescript doesn't honor any of these properties.  From what I can tell, the _only_ way to change a font in Nativescript is by a CSS class.  
+So I had to comprise a scheme that formalizes a font name into a class of a similarly decorated name.  So you can set this class, or set the "font-name" attribute and get the new font.
+I already dealt with the issue of adding your own fonts, and using @font-face declarations for Electron and moving font files to the font folder for Nativescript.  
+Now I think I have a solution and am ready to document it.
+
+It's not a horrible solution, but for some reason, I chafed against it and had to go to a Plan C attempt before I found something practical.
+
+Cest La Vie.
+
+
