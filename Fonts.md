@@ -39,6 +39,9 @@ Bold version of the serif font.
 
 ---
 
+_The following fonts should be available on all modern Android devices (since Oreo), but may not render on the emulator_
+_They are available for iOS_
+
 #### Serif-Mono
 A mono-spaced font with serifs.
 
