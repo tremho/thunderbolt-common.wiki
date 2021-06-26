@@ -1,0 +1,58 @@
+
+The Intl support on Electron reveals it supports the following languages for Intl.DateTimeFormat:
+
+- "am" Amharic (Ethiopian Semitic)
+- "ar", Arabic 
+    - AE (United Arab Emirates)
+    - 
+- "az", Azerbaijani (Azeri)
+- "bn", Bengali
+- "bs", Bosnian
+- "bg", Bulgarian
+- "ca", Catalan,Valencian
+- "zh", Chinese
+- "hr", Croatian
+- "cs", Czech
+- "da", Danish
+- "nl", Dutch, Flemish
+- "en", English
+- "et", Estonian
+- "fi", Finnish
+- "fr", French
+- "de", German
+- "el", Greek (Modern)
+- "gu", Gujarati
+- "he", Hebrew
+- "hi", Hindi
+- "hu", Hungarian
+- "id", Indonesian
+- "it", Italian
+- "ja", Japanese
+- "kn", Kannada (SW India)
+- "lt", Lithuanian
+- "lv", Latvian
+- "ms", Malay
+- "ml", Malayalam
+- "mr", Marathi
+- "nb", Norwegian Bokmål
+- "pa", Punjabi
+- "fa", Persian
+- "pl", Polish
+- "pt", Portuguese
+- "ro", Romanian
+- "ru", Russian
+- "sr", Serbian
+- "sk", Slovak
+- "sl", Slovenian
+- "es", Spanish
+- "sw", Swahili
+- "sv", Swedish
+- "ta", Tamil
+- "te", Telugu
+- "th", Thai
+- "fil", Filipino
+- "tr", Turkish
+- "uk", Ukrainian
+- "uz", Uzbek
+- "vi" Vietnamese
+
