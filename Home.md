@@ -35,3 +35,4 @@ Here we will continue our _mad_ ramblings, but we'll be __organized and *civiliz
 
 [Journal notes](https://github.com/tremho/thunderbolt-common/wiki/Journal-notes)
 
+[New Journal notes](https://github.com/tremho/thunderbolt-common/wiki/New-Journal)
