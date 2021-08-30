@@ -12,9 +12,7 @@ Here's my idea:
 
 - create an account dashboard console where developer can upload test versions of all variants, mobile + desktop (5 total, plus sku variants) and manage their access to groups of testers.
 
-**
-- pair this with a Telematics API that can be optionally built into the app so test and crash reports can be collected for each.
-**
+- **pair this with a Telematics API that can be optionally built into the app so test and crash reports can be collected for each.**
 
 App build will have an expiration (similar to TestFlight) and downloads will be limited to one per day per user.
 Each user has a unique link so link use can be monitored
