@@ -40,3 +40,41 @@ requirements for any standard components we will need.
    - should include screenshot capture and xmit 
 
 This todo list hasn't changed much.  We keep pecking away at it.  Jove will mature in it's time, but if I'm in a race with Ionic, I've already lost. I think we can still get a share of the market as the odd one out, even from a late-comer stance.
+
+
+### Revisiting notes 
+Looks like the last entries were nearly 6 months ago.  
+
+Suffice it to say that although I've been working on this continually since then, not much has really changed, except
+that things have gotten better and tighter overall.  Book of Jove is coming along.
+
+Currently, I'm diverted to finish Doc-Holiday so that I can return to documenting Jove.
+
+In continuation and addition to the list above, here's my current take:
+
+- [ ] Finish Doc-Holiday                                                 [Mar]
+- [ ] Complete API docs and Book of Jove                                 [Apr]
+   - [ ] This includes finishing moon info for planet facts
+
+Revisit and fold in
+- [ ] Date and Time -- I think this was basically ready.  doc it and npm publish.  [Apr] 
+- [ ] Unit Types -- I think this still needs some work. clean, doc and npm publish.   [Apr] 
+- [ ] Internationalization -- I think this is close, and it is on npm. Revise and republish.  [May]
+- [ ] Formatting -- Should tie all the above together  [May]
+- [ ] Logging -- Uses formatting; configurable output and color options; inter-process messaging.  [Jun]
+- [ ] Telemetry -- like Sniff. Core events and custom events. Consider a subscription service.   [Jun]
+
+
+- [ ] Build in Doc-Holiday. [Jul]
+
+
+Extending
+- [ ] Look into canvases; contact Triniwiz.      [Jul]
+- [ ] Explore C coding support.  [Aug]
+- [ ] Look at other language support, at least architectural plan / PoC. [Sep]
+
+I'm assuming I will be working a real job soon, so my [Mon] estimates here are an optimistic spin with that in mind.
+Which puts us to [October 2022] for a jove Beta.
+
+I should star Alcaeus before that.  Serially, that would be in, say [jul], but I think I can do it in parallel in say [Apr] and have it done by [Aug]
+
